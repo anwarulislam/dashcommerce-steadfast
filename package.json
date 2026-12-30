@@ -1,0 +1,47 @@
+{
+  "name": "@anwarulislam/dashcommerce-steadfast",
+  "version": "0.1.0",
+  "description": "Steadfast Courier booking, COD and delivery tracking for DashCommerce on EmDash and Cloudflare D1",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:anwarulislam/dashcommerce-steadfast",
+  "keywords": [
+    "emdash",
+    "dashcommerce",
+    "steadfast",
+    "courier",
+    "bangladesh",
+    "cloudflare"
+  ],
+  "exports": {
+    ".": "./src/plugin.js",
+    "./plugin": "./src/plugin.js",
+    "./runtime": "./src/runtime.js",
+    "./admin": "./src/admin/entry.js",
+    "./service": "./src/service.js",
+    "./webhook": "./src/webhook.js",
+    "./migrations/*": "./migrations/*"
+  },
+  "files": [
+    "src",
+    "migrations",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "peerDependencies": {
+    "@dashcommerce/core": "0.12.x",
+    "emdash": "1.8.x",
+    "@emdash-cms/admin": "1.8.x",
+    "react": "^19.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "esbuild src/admin/entry.jsx --jsx=automatic --format=esm --outfile=src/admin/entry.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.4"
+  }
+}
