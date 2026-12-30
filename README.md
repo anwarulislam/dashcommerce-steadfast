@@ -8,13 +8,28 @@ An independent native [EmDash](https://github.com/emdash-cms/emdash) plugin for 
 - Check balance, retrieve a phone's delivery score, refresh status and accept courier updates.
 - Block preview orders, concurrent submissions and retries after ambiguous booking failures.
 
+## Choose an installation path
+
+| Package | Purpose |
+| --- | --- |
+| [Native npm package](https://www.npmjs.com/package/@anwarulislam/dashcommerce-steadfast) | Adds courier operations to the deployed storefront. |
+| [EmDash registry companion](https://plugins.emdashcms.com/plugins/@anwaar.bsky.social/dashcommerce-steadfast) | Adds a setup guide in EmDash. It requests no permissions and does not book shipments. |
+
+The [companion source](./registry-setup) is maintained here and published separately. Installing the guide is optional.
+
 ## Compatibility
 
 Designed for native DashCommerce 0.12.x, EmDash 1.8.x, React 19 and Astro on Cloudflare Workers with D1 bound as `DB`. The plugin uses native code, Worker secrets and the current DashCommerce order storage schema. It is not a sandboxed marketplace package. Retest integrations when upgrading DashCommerce or EmDash.
 
 ## Installation
 
-In the storefront project install the tagged source from GitHub. The compiled React entry is checked in.
+From the storefront project, install the native plugin using npm.
+
+```sh
+npm install @anwarulislam/dashcommerce-steadfast@0.1.0
+```
+
+Alternatively, install the same version from the GitHub tag using Bun. Choose one source. The compiled React entry is included.
 
 ```sh
 bun add https://github.com/anwarulislam/dashcommerce-steadfast/archive/refs/tags/v0.1.0.tar.gz
