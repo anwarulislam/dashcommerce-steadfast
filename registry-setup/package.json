@@ -1,0 +1,16 @@
+{
+  "name": "dashcommerce-steadfast-setup",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.mjs && emdash-plugin validate",
+    "build": "emdash-plugin build",
+    "bundle": "emdash-plugin bundle"
+  },
+  "devDependencies": {
+    "@emdash-cms/blocks": "1.8.0",
+    "@emdash-cms/plugin-cli": "0.13.9"
+  }
+}

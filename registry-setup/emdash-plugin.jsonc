@@ -1,0 +1,49 @@
+{
+  "$schema": "./node_modules/@emdash-cms/plugin-cli/schemas/emdash-plugin.schema.json",
+  "slug": "dashcommerce-steadfast",
+  "publisher": "did:plc:ue64zfmk4wfmp3q2kpo7kdit",
+  "name": "Steadfast Courier Setup for DashCommerce",
+  "description": "Setup guide for Steadfast Courier on DashCommerce and Cloudflare D1. Learn to configure COD, invoices and delivery tracking.",
+  "license": "MIT",
+  "keywords": [
+    "dashcommerce",
+    "steadfast",
+    "courier",
+    "bangladesh",
+    "shipping"
+  ],
+  "author": {
+    "name": "anwarulislam"
+  },
+  "security": {
+    "url": "https://github.com/anwarulislam/dashcommerce-steadfast/security"
+  },
+  "repo": "https://github.com/anwarulislam/dashcommerce-steadfast",
+  "capabilities": [],
+  "allowedHosts": [],
+  "storage": {},
+  "admin": {
+    "pages": [
+      {
+        "path": "/setup",
+        "label": "Steadfast setup",
+        "icon": "truck"
+      }
+    ]
+  },
+  "release": {
+    "requires": {
+      "env:emdash": ">=1.8.0"
+    },
+    "artifacts": {
+      "icon": {
+        "file": "./icon.png"
+      },
+      "screenshots": [
+        {
+          "file": "./screenshots/setup.png"
+        }
+      ]
+    }
+  }
+}
