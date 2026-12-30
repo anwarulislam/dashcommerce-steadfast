@@ -11,6 +11,7 @@
   },
   "devDependencies": {
     "@emdash-cms/blocks": "1.8.0",
-    "@emdash-cms/plugin-cli": "0.13.9"
+    "@emdash-cms/plugin-cli": "0.13.9",
+    "typescript": "5.9.3"
   }
 }
